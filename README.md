@@ -7,4 +7,4 @@ For adults with severe or complex mental illness (SCMI), we want to know who is 
 
 Knowing which groups of people with SCMI are most at risk would allow us to find those who need the most support and who is most likely to be overlooked and why, allowing us to improve screening and diagnosis in people with SCMI. 
 
-Naomi Launders, Naomi.launders.19@ucl.ac.uk 
+Naomi Launders, Naomi.launders@ucl.ac.uk 
